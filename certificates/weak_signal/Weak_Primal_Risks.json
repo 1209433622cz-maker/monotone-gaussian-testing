@@ -1,0 +1,25 @@
+{
+  "observation_bins_per_axis": 257,
+  "last_finite_observation_edge": "8",
+  "variance_nodes_per_axis": 2841,
+  "variance_node_denominator": 268435456,
+  "relative_step_denominator": 2048,
+  "log_variance_step_upper": "1/2048",
+  "probability_denominator": 17179869184,
+  "conditional_probability_denominator": 134217728,
+  "maximum_node_size_upper": "115292164688675595/2305843009213693952",
+  "minimum_node_power_lower": "116866019774055639/2305843009213693952",
+  "size_extremal_grid_point": [
+    "2",
+    "2"
+  ],
+  "power_extremal_grid_point_signal_first": [
+    "6724905/4194304",
+    "2"
+  ],
+  "size_interpolation_error": "1/33554432",
+  "power_interpolation_error": "11/268435456",
+  "unscaled_size_upper": "115292233408152331/2305843009213693952",
+  "level_repair": "576460752303423488/576461167040761655",
+  "power_lower": "116865925284775127/2305844668163046620"
+}

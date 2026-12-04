@@ -1,0 +1,84 @@
+{
+  "level": "1/20",
+  "baseline_standardized_signal": "5/2",
+  "policies_sha256": "41c2bee0f6ac04f4e24941d9a3f4d8b8f2b7c415cb84f4ac13688c99c2c115c1",
+  "monotone_dual_sha256": "1cfb0ca8f69fd7f971cabca2f8a91d460f18c9cdc197dae2f8e5255a36d6f899",
+  "cases": {
+    "severe": {
+      "variance_interval": [
+        "1/2",
+        "2"
+      ],
+      "free_policy": {
+        "observation_bins": 35,
+        "variance_nodes_per_axis": 193,
+        "log_step_upper": "1/64",
+        "maximum_node_size_upper": "229523896475255705/4611686018427387904",
+        "minimum_node_power_lower_by_axis": [
+          "12453485620174953/144115188075855872",
+          "12453485620174953/144115188075855872"
+        ],
+        "size_upper_before_repair": "229664633963611033/4611686018427387904",
+        "power_lower_before_repair": "12441940748083305/144115188075855872",
+        "level_repair": "1",
+        "size_upper": "229664633963611033/4611686018427387904",
+        "power_lower": "12441940748083305/144115188075855872"
+      },
+      "monotone_policy": {
+        "observation_bins": 35,
+        "variance_nodes_per_axis": 193,
+        "log_step_upper": "1/64",
+        "maximum_node_size_upper": "229515703821047959/4611686018427387904",
+        "minimum_node_power_lower_by_axis": [
+          "307788501630341525/4611686018427387904",
+          "307788501630341525/4611686018427387904"
+        ],
+        "size_upper_before_repair": "229656441309403287/4611686018427387904",
+        "power_lower_before_repair": "307419065723408789/4611686018427387904",
+        "level_repair": "1",
+        "size_upper": "229656441309403287/4611686018427387904",
+        "power_lower": "307419065723408789/4611686018427387904"
+      },
+      "monotone_dual": {
+        "corner_variables": 10404,
+        "order_constraints": 20604,
+        "nonzero_order_multipliers": 3416,
+        "size_multiplier": "1794954065835/1099511627776",
+        "positive_residual_cost": "47398988362055254484822229435/85070591730234615865843651857942052864",
+        "power_upper": "6943892256071591338006170173414539707/85070591730234615865843651857942052864"
+      },
+      "certified_gap_lower": "400533240253243599049190561477328453/85070591730234615865843651857942052864"
+    }
+  },
+  "uniform_extension": {
+    "applies_independently_to_both_coordinates": true,
+    "lower_variance_endpoints": [
+      "24999/50000",
+      "25001/50000"
+    ],
+    "upper_variance_endpoints": [
+      "99999/50000",
+      "100001/50000"
+    ],
+    "standardized_single_coordinate_signals": [
+      "2499/1000",
+      "2501/1000"
+    ],
+    "log_variance_change_lower_end_or_clipping": "1/24999",
+    "log_variance_change_upper_end": "1/99999",
+    "centered_log_variance_risk_constant": "71/200",
+    "shifted_log_variance_risk_constant": "18/25",
+    "free_size_perturbation_upper": "71/2499900",
+    "dual_size_perturbation_upper": "71/9999900",
+    "power_perturbation_upper": "55373/124995000",
+    "level_repair": "1",
+    "size_upper": "143616512038234891484471/2882188469366656755302400",
+    "unrestricted_power_lower": "193400036687168542659343/2251709741692700590080000",
+    "monotone_power_upper": "404063402294362535071892978232680086932560778633/4922820499691917871941215626255012529197547520000",
+    "gap_lower": "56277456976265296351376239703256962221217759077/14768461499075753615823646878765037587592642560000"
+  },
+  "certificate_index": {
+    "B.1": "cases.severe",
+    "B.3": "uniform_extension"
+  }
+}

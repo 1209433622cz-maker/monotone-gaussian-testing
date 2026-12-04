@@ -1,0 +1,395 @@
+{
+  "certificates": {
+    "B.1": {
+      "variance_interval": [
+        "1/2",
+        "2"
+      ],
+      "free_policy": {
+        "observation_bins": 35,
+        "variance_nodes_per_axis": 193,
+        "log_step_upper": "1/64",
+        "maximum_node_size_upper": "229523896475255705/4611686018427387904",
+        "minimum_node_power_lower_by_axis": [
+          "12453485620174953/144115188075855872",
+          "12453485620174953/144115188075855872"
+        ],
+        "size_upper_before_repair": "229664633963611033/4611686018427387904",
+        "power_lower_before_repair": "12441940748083305/144115188075855872",
+        "level_repair": "1",
+        "size_upper": "229664633963611033/4611686018427387904",
+        "power_lower": "12441940748083305/144115188075855872"
+      },
+      "monotone_policy": {
+        "observation_bins": 35,
+        "variance_nodes_per_axis": 193,
+        "log_step_upper": "1/64",
+        "maximum_node_size_upper": "229515703821047959/4611686018427387904",
+        "minimum_node_power_lower_by_axis": [
+          "307788501630341525/4611686018427387904",
+          "307788501630341525/4611686018427387904"
+        ],
+        "size_upper_before_repair": "229656441309403287/4611686018427387904",
+        "power_lower_before_repair": "307419065723408789/4611686018427387904",
+        "level_repair": "1",
+        "size_upper": "229656441309403287/4611686018427387904",
+        "power_lower": "307419065723408789/4611686018427387904"
+      },
+      "monotone_dual": {
+        "corner_variables": 10404,
+        "order_constraints": 20604,
+        "nonzero_order_multipliers": 3416,
+        "size_multiplier": "1794954065835/1099511627776",
+        "positive_residual_cost": "47398988362055254484822229435/85070591730234615865843651857942052864",
+        "power_upper": "6943892256071591338006170173414539707/85070591730234615865843651857942052864"
+      },
+      "certified_gap_lower": "400533240253243599049190561477328453/85070591730234615865843651857942052864"
+    },
+    "B.2": {
+      "variance_interval_each_axis": [
+        "4/5",
+        "5/4"
+      ],
+      "level": "1/20",
+      "standardized_signal_each_axis": "5/2",
+      "unrestricted_primal": {
+        "witness_sha256": "e42d7cb6fdbef2cbc76c932d3346416b1f8335dc6147a3fa04345a8713792713",
+        "observation_bins": 641,
+        "variance_nodes_per_axis": 321,
+        "probability_denominator": 2147483648,
+        "maximum_node_size_upper": "57646364882280241/1152921504606846976",
+        "maximum_node_size_location": [
+          "5/4",
+          "5/4"
+        ],
+        "minimum_node_power_lower_either_signal_axis": "225359559367325775/576460752303423488",
+        "minimum_node_power_location_signal_axis_first": [
+          "4/5",
+          "739/800"
+        ],
+        "log_variance_step_upper": "9/5120",
+        "size_interpolation_error_upper": "81/209715200",
+        "power_interpolation_error_upper": "1701/1677721600",
+        "size_upper_before_level_repair": "1441170254612237257/28823037615171174400",
+        "level_repair": "1441151880758558720/1441170254612237257",
+        "size_upper": "1/20",
+        "power_lower": "5633974372704403383/14411702546122372570"
+      },
+      "monotone_dual": {
+        "finite_observation_slabs": 32768,
+        "last_finite_observation_edge": "8",
+        "lattice_vertices_per_axis": 32770,
+        "size_multiplier": "489/128",
+        "one_dimensional_probability_denominator": 68719476736,
+        "row_probability_denominator": 281474976710656,
+        "frontier_maximum_integer": 7064777747840345,
+        "dual_remainder_upper": "7064777747840345/36028797018963968",
+        "power_upper": "69734204642079421/180143985094819840"
+      },
+      "monotone_primal_check": {
+        "max_test_threshold": "2500457/1000000",
+        "size_upper": "59029568070910695399/1180591620717411303424",
+        "power_lower": "1827375130190027924785/4722366482869645213696"
+      },
+      "unrestricted_dual_check": {
+        "signal_axis_variance": "4/5",
+        "background_axis_variance": "461611/500000",
+        "size_multiplier": "979/256",
+        "observation_bins": 2049,
+        "uncertain_sign_bins": 6778,
+        "positive_cells_cost_upper": "241455801537199779998935/1208925819614629174706176",
+        "sign_uncertain_cells_cost_upper": "5164966343670404995123838539595/664613997892457936451903530140172288",
+        "power_upper": "1299141806355231215875240380972053623/3323069989462289682259517650700861440"
+      },
+      "power_gap_lower_probability": "198759616579688736923401923592735/51923630573192916439308148750155776",
+      "power_gap_lower_percentage_points": "4968990414492218423085048089818375/12980907643298229109827037187538944",
+      "power_gap_upper_probability": "13240875825556000653959968282031223/3323069989462289682259517650700861440",
+      "power_gap_upper_percentage_points": "66204379127780003269799841410156115/166153499473114484112975882535043072"
+    },
+    "B.3": {
+      "applies_independently_to_both_coordinates": true,
+      "lower_variance_endpoints": [
+        "24999/50000",
+        "25001/50000"
+      ],
+      "upper_variance_endpoints": [
+        "99999/50000",
+        "100001/50000"
+      ],
+      "standardized_single_coordinate_signals": [
+        "2499/1000",
+        "2501/1000"
+      ],
+      "log_variance_change_lower_end_or_clipping": "1/24999",
+      "log_variance_change_upper_end": "1/99999",
+      "centered_log_variance_risk_constant": "71/200",
+      "shifted_log_variance_risk_constant": "18/25",
+      "free_size_perturbation_upper": "71/2499900",
+      "dual_size_perturbation_upper": "71/9999900",
+      "power_perturbation_upper": "55373/124995000",
+      "level_repair": "1",
+      "size_upper": "143616512038234891484471/2882188469366656755302400",
+      "unrestricted_power_lower": "193400036687168542659343/2251709741692700590080000",
+      "monotone_power_upper": "404063402294362535071892978232680086932560778633/4922820499691917871941215626255012529197547520000",
+      "gap_lower": "56277456976265296351376239703256962221217759077/14768461499075753615823646878765037587592642560000"
+    },
+    "B.4": {
+      "parameters": [
+        [
+          "1/2",
+          "2",
+          "7/6"
+        ],
+        [
+          "1/2",
+          "2",
+          "7/6"
+        ]
+      ],
+      "level": "1/20",
+      "monotone_value": "1/20",
+      "closed_form_witness": {
+        "parameters": [
+          [
+            "1/2",
+            "2",
+            "7/6"
+          ],
+          [
+            "1/2",
+            "2",
+            "7/6"
+          ]
+        ],
+        "level": "1/20",
+        "smoothing_variance": "13/72",
+        "minimum_null_product": "2197/3869893",
+        "test_coefficient": "3869893/77353920",
+        "test_range_upper": "3869893/38676960",
+        "test_size_exact": "1/20",
+        "test_worst_power_exact": "3869893/77353920",
+        "monotone_value": "1/20",
+        "gap_lower": "2197/77353920"
+      },
+      "unrestricted_primal": {
+        "observation_bins_per_axis": 257,
+        "last_finite_observation_edge": "8",
+        "variance_nodes_per_axis": 2841,
+        "variance_node_denominator": 268435456,
+        "relative_step_denominator": 2048,
+        "log_variance_step_upper": "1/2048",
+        "probability_denominator": 17179869184,
+        "conditional_probability_denominator": 134217728,
+        "maximum_node_size_upper": "115292164688675595/2305843009213693952",
+        "minimum_node_power_lower": "116866019774055639/2305843009213693952",
+        "size_extremal_grid_point": [
+          "2",
+          "2"
+        ],
+        "power_extremal_grid_point_signal_first": [
+          "6724905/4194304",
+          "2"
+        ],
+        "size_interpolation_error": "1/33554432",
+        "power_interpolation_error": "11/268435456",
+        "unscaled_size_upper": "115292233408152331/2305843009213693952",
+        "level_repair": "576460752303423488/576461167040761655",
+        "power_lower": "116865925284775127/2305844668163046620"
+      },
+      "unrestricted_dual_witness": {
+        "weight_denominator": 268435456,
+        "null_size_masses": [
+          [
+            "2",
+            "2",
+            272038719
+          ]
+        ],
+        "alternative_probabilities": [
+          [
+            "1/2",
+            "1/2",
+            33335778
+          ],
+          [
+            "1/2",
+            "113/64",
+            20410224
+          ],
+          [
+            "1/2",
+            "453/256",
+            15361785
+          ],
+          [
+            "269/256",
+            "2",
+            34422733
+          ],
+          [
+            "141/128",
+            "205/128",
+            64010091
+          ],
+          [
+            "283/256",
+            "51/32",
+            40886230
+          ],
+          [
+            "3/2",
+            "83/128",
+            14614817
+          ],
+          [
+            "409/256",
+            "2",
+            2207138
+          ],
+          [
+            "205/128",
+            "2",
+            43186660
+          ]
+        ]
+      },
+      "unrestricted_dual": {
+        "cutoff": 12,
+        "maximum_partition_depth": 20,
+        "integration_tolerance": "1/500000000",
+        "gaussian_denominator": 4503599627370496,
+        "integral_denominator": 288230376151711744,
+        "subdivisions": 4308,
+        "terminal_cells": {
+          "sign_uncertain": 7498,
+          "nonpositive": 10125,
+          "nonnegative": 7995
+        },
+        "null_size_multiplier": "272038719/268435456",
+        "bounded_domain_positive_part_lower": "3364126214749/288230376151711744",
+        "bounded_domain_positive_part_upper": "3364702509747/288230376151711744",
+        "unbounded_tail_upper": "1/2251799813685248",
+        "power_upper": "73041661096970239/1441151880758558720"
+      },
+      "unrestricted_dual_arb_check": {
+        "cutoff": 11,
+        "maximum_partition_depth": 20,
+        "integration_tolerance": "1/1000000000",
+        "gaussian_denominator": 4503599627370496,
+        "integral_denominator": 288230376151711744,
+        "subdivisions": 5490,
+        "terminal_cells": {
+          "sign_uncertain": 10270,
+          "nonpositive": 12338,
+          "nonnegative": 10108
+        },
+        "null_size_multiplier": "272038719/268435456",
+        "bounded_domain_positive_part_lower": "1682097593531/144115188075855872",
+        "bounded_domain_positive_part_upper": "1682241664399/144115188075855872",
+        "unbounded_tail_upper": "2071/288230376151711744",
+        "power_upper": "73041660001075209/1441151880758558720"
+      },
+      "power_lower": "116865925284775127/2305844668163046620",
+      "power_upper": "73041661096970239/1441151880758558720",
+      "gap_lower": "393422969155699/576461167040761655",
+      "gap_upper": "984067059042303/1441151880758558720",
+      "gap_interval_width": "58838673908808247936294229237/166153619013013468147061549768376320"
+    },
+    "B.5": {
+      "reference_certificate": "B.4",
+      "reference_level": "1/20",
+      "reference_unrestricted_power_lower": "116865925284775127/2305844668163046620",
+      "identical_parameter_ranges_on_each_axis": {
+        "lower_variance_endpoint": [
+          "2499/5000",
+          "2501/5000"
+        ],
+        "upper_variance_endpoint": [
+          "2499/1250",
+          "2501/1250"
+        ],
+        "standardized_signal": [
+          "1747/1500",
+          "1753/1500"
+        ]
+      },
+      "relative_endpoint_radius": "1/2500",
+      "signal_radius": "1/500",
+      "log_variance_transport_bound": "1/2499",
+      "monotone_plateau_at_every_interior_level": true,
+      "minimum_log_variance_ratio_lower": "53662264/39046875",
+      "maximum_squared_signal": "3073009/2250000",
+      "localized_risk_cap": "51/1000",
+      "gaussian_enclosures": {
+        "shift_score_threshold": "8/5",
+        "shift_threshold_density_upper": "111/1000",
+        "shift_threshold_survival_lower": "5479/100000",
+        "center_score_normal_threshold": "2",
+        "center_threshold_density_upper": "27/500",
+        "center_threshold_survival_lower": "91/4000"
+      },
+      "risk_derivative_bounds": {
+        "centered_log_variance": "117/1000",
+        "shifted_log_variance": "179/1000",
+        "standardized_shift": "21/200"
+      },
+      "size_transport_cost": "39/416500",
+      "power_transport_cost": "82079/249900000",
+      "transported_size_upper": "5216/104125",
+      "transported_power_lower": "1450776665207357476688851/28811529128697267516900000",
+      "level_factor": "20825/20864",
+      "unrestricted_power_lower": "1450776665207357476688851/28865485893932282807808000",
+      "gap_lower": "7502370510743336298451/28865485893932282807808000",
+      "gap_lower_percentage_points": "7502370510743336298451/288654858939322828078080",
+      "level_band": [
+        "1/25",
+        "3/50"
+      ],
+      "level_band_factor_lower": "4/5",
+      "level_band_gap_lower_percentage_points": "7502370510743336298451/360818573674153535097600"
+    }
+  },
+  "table_1": {
+    "rounding": "outward",
+    "power_percent_and_loss_pp": {
+      "B.1": {
+        "unrestricted_lower": "8.63333",
+        "monotone_lower": "6.66608",
+        "monotone_upper": "8.16251",
+        "loss_lower": "0.47082"
+      },
+      "B.2": {
+        "unrestricted_lower": "39.09305",
+        "unrestricted_upper": "39.09463",
+        "monotone_lower": "38.69617",
+        "monotone_upper": "38.71026",
+        "loss_lower": "0.38279",
+        "loss_upper": "0.39846"
+      },
+      "B.4": {
+        "unrestricted_lower": "5.06824",
+        "unrestricted_upper": "5.06829",
+        "monotone_exact": "5",
+        "loss_lower": "0.06824795",
+        "loss_upper": "0.06828337"
+      }
+    }
+  },
+  "source_records": {
+    "B.1": "wide_and_box/certificate.json#cases.severe",
+    "B.2": "moderate/Moderate_Benchmark_Certificate.json",
+    "B.3": "wide_and_box/certificate.json#uniform_extension",
+    "B.4": {
+      "closed_form": "weak_signal/Calibrated_Weak_Signal.json",
+      "primal_witness": "weak_signal/Weak_Primal_Witness.json",
+      "primal_risks": "weak_signal/Weak_Primal_Risks.json",
+      "dual_witness": "weak_signal/Weak_Dual_Witness.json",
+      "dual_integral": "weak_signal/Weak_Dual_Integral.json",
+      "dual_integral_arb_check": "weak_signal/Weak_Dual_Integral_Arb.json"
+    },
+    "B.5": "weak_signal/Weak_Uniform_Box.json"
+  },
+  "provenance": {
+    "wider_interval_and_box_source_archive_sha256": "1f1f3957f320b399c6c900a93ebeb98ce66ff2181be9dee547beb38594664174"
+  }
+}

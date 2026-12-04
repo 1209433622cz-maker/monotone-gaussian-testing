@@ -1,0 +1,18 @@
+{
+  "cutoff": 12,
+  "maximum_partition_depth": 20,
+  "integration_tolerance": "1/500000000",
+  "gaussian_denominator": 4503599627370496,
+  "integral_denominator": 288230376151711744,
+  "subdivisions": 4308,
+  "terminal_cells": {
+    "sign_uncertain": 7498,
+    "nonpositive": 10125,
+    "nonnegative": 7995
+  },
+  "null_size_multiplier": "272038719/268435456",
+  "bounded_domain_positive_part_lower": "3364126214749/288230376151711744",
+  "bounded_domain_positive_part_upper": "3364702509747/288230376151711744",
+  "unbounded_tail_upper": "1/2251799813685248",
+  "power_upper": "73041661096970239/1441151880758558720"
+}

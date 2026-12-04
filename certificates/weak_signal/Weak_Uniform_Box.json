@@ -1,0 +1,53 @@
+{
+  "reference_certificate": "B.4",
+  "reference_level": "1/20",
+  "reference_unrestricted_power_lower": "116865925284775127/2305844668163046620",
+  "identical_parameter_ranges_on_each_axis": {
+    "lower_variance_endpoint": [
+      "2499/5000",
+      "2501/5000"
+    ],
+    "upper_variance_endpoint": [
+      "2499/1250",
+      "2501/1250"
+    ],
+    "standardized_signal": [
+      "1747/1500",
+      "1753/1500"
+    ]
+  },
+  "relative_endpoint_radius": "1/2500",
+  "signal_radius": "1/500",
+  "log_variance_transport_bound": "1/2499",
+  "monotone_plateau_at_every_interior_level": true,
+  "minimum_log_variance_ratio_lower": "53662264/39046875",
+  "maximum_squared_signal": "3073009/2250000",
+  "localized_risk_cap": "51/1000",
+  "gaussian_enclosures": {
+    "shift_score_threshold": "8/5",
+    "shift_threshold_density_upper": "111/1000",
+    "shift_threshold_survival_lower": "5479/100000",
+    "center_score_normal_threshold": "2",
+    "center_threshold_density_upper": "27/500",
+    "center_threshold_survival_lower": "91/4000"
+  },
+  "risk_derivative_bounds": {
+    "centered_log_variance": "117/1000",
+    "shifted_log_variance": "179/1000",
+    "standardized_shift": "21/200"
+  },
+  "size_transport_cost": "39/416500",
+  "power_transport_cost": "82079/249900000",
+  "transported_size_upper": "5216/104125",
+  "transported_power_lower": "1450776665207357476688851/28811529128697267516900000",
+  "level_factor": "20825/20864",
+  "unrestricted_power_lower": "1450776665207357476688851/28865485893932282807808000",
+  "gap_lower": "7502370510743336298451/28865485893932282807808000",
+  "gap_lower_percentage_points": "7502370510743336298451/288654858939322828078080",
+  "level_band": [
+    "1/25",
+    "3/50"
+  ],
+  "level_band_factor_lower": "4/5",
+  "level_band_gap_lower_percentage_points": "7502370510743336298451/360818573674153535097600"
+}

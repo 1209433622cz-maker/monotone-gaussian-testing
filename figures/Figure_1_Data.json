@@ -1,0 +1,65 @@
+{
+  "alpha": "1/20",
+  "unit": "percentage points",
+  "values_sha256": "6c79bd8a5af5f5e1e6c141fcc85f3305fe0e405579aa2a587a093df9ceda492f",
+  "matplotlib": "3.10.7",
+  "bounds": [
+    {
+      "certificate": "B.1",
+      "setting": "Wide rectangle",
+      "lower_pp": "0.47082",
+      "upper_pp": null,
+      "lower_macro": "WideGapLowPP",
+      "upper_macro": null
+    },
+    {
+      "certificate": "B.2",
+      "setting": "Intermediate rectangle",
+      "lower_pp": "0.38279",
+      "upper_pp": "0.39846",
+      "lower_macro": "ModerateGapLowPP",
+      "upper_macro": "ModerateGapHighPP"
+    },
+    {
+      "certificate": "B.4",
+      "setting": "Weak-signal rectangle",
+      "lower_pp": "0.06824795",
+      "upper_pp": "0.06828337",
+      "lower_macro": "WeakGapCertifiedLowPP",
+      "upper_macro": "WeakGapCertifiedHighPP"
+    },
+    {
+      "certificate": "B.3",
+      "setting": "Strong-signal box",
+      "lower_pp": "0.38106",
+      "upper_pp": null,
+      "lower_macro": "BoxGapLowPP",
+      "upper_macro": null
+    },
+    {
+      "certificate": "B.5",
+      "setting": "Weak-signal box",
+      "lower_pp": "0.025990",
+      "upper_pp": null,
+      "lower_macro": "WeakBoxGapLowPP",
+      "upper_macro": null
+    }
+  ],
+  "composite_power_percent": [
+    {
+      "setting": "Unrestricted rule",
+      "lower": "43.039",
+      "upper": null
+    },
+    {
+      "setting": "Full monotone class",
+      "lower": null,
+      "upper": "37.188"
+    },
+    {
+      "setting": "\u0160id\u00e1k maximum test",
+      "lower": "28.403",
+      "upper": "28.404"
+    }
+  ]
+}

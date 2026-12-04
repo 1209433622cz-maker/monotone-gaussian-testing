@@ -1,0 +1,61 @@
+{
+  "variance_interval_each_axis": [
+    "4/5",
+    "5/4"
+  ],
+  "level": "1/20",
+  "standardized_signal_each_axis": "5/2",
+  "unrestricted_primal": {
+    "witness_sha256": "e42d7cb6fdbef2cbc76c932d3346416b1f8335dc6147a3fa04345a8713792713",
+    "observation_bins": 641,
+    "variance_nodes_per_axis": 321,
+    "probability_denominator": 2147483648,
+    "maximum_node_size_upper": "57646364882280241/1152921504606846976",
+    "maximum_node_size_location": [
+      "5/4",
+      "5/4"
+    ],
+    "minimum_node_power_lower_either_signal_axis": "225359559367325775/576460752303423488",
+    "minimum_node_power_location_signal_axis_first": [
+      "4/5",
+      "739/800"
+    ],
+    "log_variance_step_upper": "9/5120",
+    "size_interpolation_error_upper": "81/209715200",
+    "power_interpolation_error_upper": "1701/1677721600",
+    "size_upper_before_level_repair": "1441170254612237257/28823037615171174400",
+    "level_repair": "1441151880758558720/1441170254612237257",
+    "size_upper": "1/20",
+    "power_lower": "5633974372704403383/14411702546122372570"
+  },
+  "monotone_dual": {
+    "finite_observation_slabs": 32768,
+    "last_finite_observation_edge": "8",
+    "lattice_vertices_per_axis": 32770,
+    "size_multiplier": "489/128",
+    "one_dimensional_probability_denominator": 68719476736,
+    "row_probability_denominator": 281474976710656,
+    "frontier_maximum_integer": 7064777747840345,
+    "dual_remainder_upper": "7064777747840345/36028797018963968",
+    "power_upper": "69734204642079421/180143985094819840"
+  },
+  "monotone_primal_check": {
+    "max_test_threshold": "2500457/1000000",
+    "size_upper": "59029568070910695399/1180591620717411303424",
+    "power_lower": "1827375130190027924785/4722366482869645213696"
+  },
+  "unrestricted_dual_check": {
+    "signal_axis_variance": "4/5",
+    "background_axis_variance": "461611/500000",
+    "size_multiplier": "979/256",
+    "observation_bins": 2049,
+    "uncertain_sign_bins": 6778,
+    "positive_cells_cost_upper": "241455801537199779998935/1208925819614629174706176",
+    "sign_uncertain_cells_cost_upper": "5164966343670404995123838539595/664613997892457936451903530140172288",
+    "power_upper": "1299141806355231215875240380972053623/3323069989462289682259517650700861440"
+  },
+  "power_gap_lower_probability": "198759616579688736923401923592735/51923630573192916439308148750155776",
+  "power_gap_lower_percentage_points": "4968990414492218423085048089818375/12980907643298229109827037187538944",
+  "power_gap_upper_probability": "13240875825556000653959968282031223/3323069989462289682259517650700861440",
+  "power_gap_upper_percentage_points": "66204379127780003269799841410156115/166153499473114484112975882535043072"
+}

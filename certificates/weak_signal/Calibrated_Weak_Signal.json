@@ -1,0 +1,23 @@
+{
+  "parameters": [
+    [
+      "1/2",
+      "2",
+      "7/6"
+    ],
+    [
+      "1/2",
+      "2",
+      "7/6"
+    ]
+  ],
+  "level": "1/20",
+  "smoothing_variance": "13/72",
+  "minimum_null_product": "2197/3869893",
+  "test_coefficient": "3869893/77353920",
+  "test_range_upper": "3869893/38676960",
+  "test_size_exact": "1/20",
+  "test_worst_power_exact": "3869893/77353920",
+  "monotone_value": "1/20",
+  "gap_lower": "2197/77353920"
+}
